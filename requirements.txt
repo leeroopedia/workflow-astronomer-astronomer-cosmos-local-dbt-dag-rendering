@@ -1,0 +1,10 @@
+# Core dependencies
+apache-airflow>=2.7.0
+astronomer-cosmos>=1.5.0
+
+# dbt adapter (Postgres used as the default example)
+dbt-postgres>=1.7.0
+
+# Profile mapping dependencies
+pydantic>=2.0.0
+PyYAML>=6.0

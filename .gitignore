@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# dbt
+target/
+dbt_packages/
+logs/
+dbt_modules/
+
+# Airflow
+airflow.db
+airflow.cfg
+webserver_config.py
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
